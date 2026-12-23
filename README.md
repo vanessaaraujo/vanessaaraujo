@@ -1,40 +1,46 @@
-## Hi 👋
-<h1 align="center">👩🏻‍💻 Vanessa Araujo</h1>
-<p align="center">
-AI Developer Aspirant, apaixonada por dados e migrando para Inteligência Artificial
-</p>
+# Hi, I'm Vanessa! 👋
+
+### Data & BI Analyst | AI & Automation Enthusiast
+
+I'm a Data Consultant with experience in Business Intelligence, Data Analytics, and business process optimization.
+
+I enjoy transforming complex business problems into practical, data-driven solutions through analytics, visualization, and automation.
+
+Currently, I'm expanding my knowledge in Artificial Intelligence, Python, SQL, and AI-powered automation.
+
+### 🚀 Technologies & Tools
+
+- **BI & Data Visualization:** Power BI, DAX
+- **Data Analysis:** Excel, SQL
+- **Programming:** Python
+- **Currently exploring:** Artificial Intelligence, Generative AI, AI Agents, and Process Automation
+
+### 🎯 What I'm working on
+
+- Building practical projects in Data Analytics and Business Intelligence.
+- Exploring AI applications for business process automation.
+- Developing Python and SQL skills.
+- Creating data-driven solutions to real-world business problems.
+
+### 🌎 About me
+
+- Based in Brazil 🇧🇷
+- Interested in international remote opportunities.
+- Languages: Portuguese, English, and Spanish.
+
+### 🇧🇷 Sobre mim
+
+Sou Consultora de Dados, com experiência em Business Intelligence, análise de dados e otimização de processos de negócio.
+
+Meu objetivo é combinar dados, tecnologia e Inteligência Artificial para desenvolver soluções que gerem eficiência e valor para as empresas.
+
+Atualmente, estou construindo projetos práticos para aprofundar meus conhecimentos em Python, SQL, IA e automação.
+
+### 📫 Connect with me
+
+- [LinkedIn](https://www.linkedin.com/in/vanessaaraujo-/)
+- [GitHub](https://github.com/vanessaaraujo)
 
 ---
 
-## 🚀 Sobre mim
-- 🎓 Analista de dados, e aspirante AI Developer
-- 📊 Focada em transformar estudos em **projetos práticos**
-- 🧠 Interesses: dados, automações, LLMs, agentes, pipelines e análise
-
----
-
-## 📈 Foco atual
-- 🐍 **Python** (fundamentos, lógica, POO)
-- 🗃️ **SQL** (queries, joins, modelagem e bancos relacionais)
-- 🤖 **Inteligência Artificial** (IA aplicada, automações, projetos com LLMs)
-- 🧪 **Projetos mensais práticos** para consolidar conhecimento
-
----
-
-## 🧩 Projetos em andamento
-- 📘 `learning-python`: exercícios, anotações, pequenos scripts
-- 📊 `sql-labs`: consultas SQL reais para treinar lógica
-- 🤖 `ai-study-projects`: pequenos projetos de IA para portfólio
-- 📝 `storytelling-dev`: resumos e insights sobre comunicação e clareza na tecnologia
-
-*(Os repositórios serão atualizados conforme evolução dos estudos.)*
-
----
-
-## 📫 Contato
-<p>
-  <a href="https://www.linkedin.com/in/vanessaaraujo-">
-    <img src="https://img.shields.io/badge/LinkedIn-blue?style=for-the-badge&logo=linkedin" />
-  </a>
-</p>
-
+⭐ *Always learning, building, and exploring new possibilities with data and AI.*
