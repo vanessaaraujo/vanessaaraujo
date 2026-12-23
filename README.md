@@ -1,6 +1,6 @@
 # Hi, I'm Vanessa! 👋
 
-### Data & BI Analyst | AI & Automation Enthusiast
+### Data & BI Consultant | AI & Automation Enthusiast
 
 I'm a Data Consultant with experience in Business Intelligence, Data Analytics, and business process optimization.
 
